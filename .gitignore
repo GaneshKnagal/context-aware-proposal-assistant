@@ -1,0 +1,56 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+.project
+.pydevproject
+.settings/
+.DS_Store
+
+# Streamlit config (Ignore cache, keep theme)
+.streamlit/*
+!.streamlit/config.toml
+
+# Local environment secrets
+.env
+
+# Temp files created by the application runtime
+temp_runtime_*
+generated_proposal.md
+generated_proposal.pdf
+client_follow_up_email.txt
+scope_of_work.md
+proposal_chat_session.json

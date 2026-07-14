@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#4F46E5" # Premium Indigo
+backgroundColor = "#0F172A" # Dark Slate
+secondaryBackgroundColor = "#1E293B" # Mid Slate
+textColor = "#F8FAFC" # Light Slate
+font = "sans serif"
